@@ -135,7 +135,7 @@ tests and documented behavior before dependent features begin.
   repository state without fabricated findings or results.
 - [ ] Live PostgreSQL and external LLM integration remain unverified. Docker
   and Compose deployment are not implemented.
-- [ ] Publish the verified project to the existing public GitHub repository
+- [x] Publish the verified project to the existing public GitHub repository
   while preserving its initial commit.
 
 ## Phase gates
