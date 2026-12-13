@@ -1,0 +1,2 @@
+# Install runtime and development dependencies declared in pyproject.toml.
+-e .[dev]
